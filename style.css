@@ -1,0 +1,61 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.calendar {
+  background: white;
+  max-width: 500px;
+  margin: auto;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+input, select, button {
+  width: 100%;
+  padding: 8px;
+  margin: 6px 0;
+}
+
+button {
+  background: #333;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.event {
+  padding: 10px;
+  margin-top: 10px;
+  color: white;
+  border-radius: 5px;
+  position: relative;
+}
+
+.work {
+  background: #3498db;
+}
+
+.personal {
+  background: #2ecc71;
+}
+
+.important {
+  background: #e74c3c;
+}
+
+.event button {
+  position: absolute;
+  right: 5px;
+  top: 5px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+  padding: 3px 6px;
+}

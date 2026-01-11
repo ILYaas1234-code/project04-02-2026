@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Customizable Calendar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>📅 Customizable Calendar</h1>
+
+  <div class="calendar">
+    <input type="text" id="title" placeholder="Event Title">
+
+    <input type="datetime-local" id="dateTime">
+
+    <select id="category">
+      <option value="work">Work</option>
+      <option value="personal">Personal</option>
+      <option value="important">Important</option>
+    </select>
+
+    <select id="repeat">
+      <option value="none">No Repeat</option>
+      <option value="daily">Daily</option>
+      <option value="weekly">Weekly</option>
+    </select>
+
+    <button onclick="addEvent()">Add Event</button>
+
+    <div id="events"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
